@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "project": "project",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1071,
+      "sha256": "ddac1d3f97a1a6af2c702d7e512a0b9f9bb43e3bf4132ce8ed7d28fbde586cca"
+    },
+    {
+      "path": "README.md",
+      "bytes": 230,
+      "sha256": "4bdbee06f23546d16e0236260ef71e1ad4065a68153a3f4977464ee86d3fa6a3"
+    },
+    {
+      "path": "app.js",
+      "bytes": 149,
+      "sha256": "db3715dc1a2da535154d73145f02312a57a592d0746833dfeb01cb3f38b7e37c"
+    },
+    {
+      "path": "package.json",
+      "bytes": 137,
+      "sha256": "e5f046e367252463214951770e19c6559972727c515543ee86c30daede53c251"
+    }
+  ],
+  "findings": [],
+  "omitted": [],
+  "commands": {
+    "start": "npm run start",
+    "test": "npm run test"
+  },
+  "evidence": [
+    {
+      "name": "真实用户验收",
+      "status": "unverified",
+      "source": "合成演示，没有用户验收记录",
+      "provenance": "user-supplied, not independently executed"
+    }
+  ],
+  "limits": [
+    "Does not run tests or certify security.",
+    "Inventory is not a source-code archive."
+  ],
+  "checklist": [
+    {
+      "name": "启动说明",
+      "status": "present"
+    },
+    {
+      "name": "授权说明",
+      "status": "present"
+    },
+    {
+      "name": "运行测试",
+      "status": "unverified"
+    },
+    {
+      "name": "用户验收",
+      "status": "unverified"
+    },
+    {
+      "name": "部署与恢复",
+      "status": "unverified"
+    }
+  ]
+}

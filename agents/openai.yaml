@@ -1,0 +1,5 @@
+interface:
+  display_name: "软件交付验收助手"
+  short_description: "把软件项目整理成交付证据、文件哈希与待验证清单，适合接单和项目移交"
+  default_prompt: "使用 $repo-handoff-skill，为这个项目整理交付验收材料，列出已验证和未验证事项，生成本地报告。"
+
